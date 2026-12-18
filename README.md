@@ -35,3 +35,6 @@ The project consists of an SPI Master module, SPI Slave module, and a Testbench 
 
 ## Conclusion
 The SPI Master-Slave communication was successfully simulated using Verilog HDL. The received data matched the transmitted data.
+## Simulation Waveform
+
+![SPI Simulation Waveform](spi_waveform.png)
